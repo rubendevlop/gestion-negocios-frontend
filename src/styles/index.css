@@ -1,0 +1,49 @@
+@import url("https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Sora:wght@600;700&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    color: #1e241f;
+    background: #f3f1ea;
+  }
+
+  body {
+    @apply bg-app-bg font-sans text-app-text antialiased;
+    margin: 0;
+    min-width: 320px;
+  }
+
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: #c7c1b4 transparent;
+  }
+}
+
+@layer components {
+  .page-shell {
+    @apply min-h-screen bg-[radial-gradient(circle_at_top_right,_rgba(31,122,93,0.12),_transparent_30%),linear-gradient(180deg,#f3f1ea_0%,#f8f5ee_100%)];
+  }
+
+  .panel {
+    @apply rounded-3xl border border-app-line bg-app-surface shadow-panel;
+  }
+
+  .panel-muted {
+    @apply rounded-3xl border border-app-line/80 bg-white/70 backdrop-blur;
+  }
+
+  .section-title {
+    @apply font-display text-2xl font-semibold tracking-tight text-app-text;
+  }
+
+  .field-label {
+    @apply mb-2 block text-sm font-semibold text-app-text;
+  }
+
+  .field-input {
+    @apply w-full rounded-2xl border border-app-line bg-white px-4 py-3 text-sm text-app-text outline-none transition focus:border-app-accent focus:ring-2 focus:ring-app-accent/20;
+  }
+}
